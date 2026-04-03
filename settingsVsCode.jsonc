@@ -1,27 +1,184 @@
 {
-    "codesnap.showWindowTitle": true,
-    "database-client.autoSync": true,
-    "database-client.enableEditorCodeLens": false,
-    "editor.codeLensFontFamily": "JetBrains Mono, Geist Mono, Fira Code",
+
+    // -------- Configuracoes de debug --------
+    "debug.console.acceptSuggestionOnEnter": "on",
+    "debug.console.closeOnEnd": true,
+
+    // -------- Configuracoes gerais --------
+    "breadcrumbs.enabled": false,
+    "diffEditor.codeLens": true,
+
+    // -------- Configuracoes do editor --------
+    "editor.autoIndent": "advanced",
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit",
+        "source.fixAll.eslint": "always"
+    },
+    "editor.cursorStyle": "line",
     "editor.cursorBlinking": "expand",
     "editor.cursorSmoothCaretAnimation": "on",
-    "editor.cursorStyle": "line",
-    "editor.fontFamily": "JetBrains Mono, Geist Mono, Fira Code",
+    "editor.definitionLinkOpensInPeek": true,
+    "editor.defaultColorDecorators": "auto",
+    "editor.folding": true,
+    "editor.foldingHighlight": false,
+    "editor.codeLensFontFamily": "JetBrains Mono, Cascadia Code, Consolas",
+    "editor.codeLensFontSize": 15,
+    "editor.fontFamily": "JetBrains Mono, Cascadia Code, Consolas",
     "editor.fontLigatures": true,
+    "editor.fontSize": 13.5,
     "editor.formatOnPaste": true,
-    "editor.formatOnSave": false,
     "editor.formatOnSaveMode": "modificationsIfAvailable",
     "editor.formatOnType": true,
-    "editor.minimap.enabled": false,
-    "editor.renderWhitespace": "trailing",
+    "editor.glyphMargin": true,
+    "editor.guides.bracketPairsHorizontal": false,
+    "editor.guides.highlightActiveIndentation": "always",
+    "editor.guides.indentation": false,
+    "editor.letterSpacing": 1,
+    "editor.lineHeight": 2,
+    "editor.linkedEditing": true,
+    "editor.matchBrackets": "near",
+    "editor.minimap.autohide": "none",
+    "editor.minimap.enabled": true,
+    "editor.semanticHighlighting.enabled": true,
     "editor.smoothScrolling": true,
+    "editor.unfoldOnClickAfterEndOfLine": true,
+    "editor.renderLineHighlight": "gutter",
+    "editor.renderWhitespace": "trailing",
+    "editor.scrollBeyondLastLine": true,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.scrollByPage": true,
+    "editor.scrollbar.vertical": "auto",
+    "editor.stickyScroll.enabled": false,
+    "editor.tabSize": 4,
+    "editor.wordWrapColumn": 150,
+
+    // -------- Configuracoes do explorer --------
     "explorer.compactFolders": false,
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.ts": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml",
+        "tsconfig.json": "tsconfig.*.json",
+        "composer.json": "composer.lock"
+    },
+
+    // -------- Configuracoes de arquivos --------
     "files.autoSave": "onFocusChange",
+    "files.associations": {
+        "*.env": "env"
+    },
+    "files.exclude": {
+        "**/.vscode": false,
+        "**/.git": false,
+        "**/.github": false,
+        "**/includes": false,
+        "**/.gitignore": false,
+        "**/.DS_Store": false,
+        "**/node_modules": false
+    },
     "files.insertFinalNewline": true,
     "files.trimFinalNewlines": true,
     "files.trimTrailingWhitespace": true,
-    "git.autofetch": true,
+
+    // -------- Configuracoes do Git --------
+    "git.autofetch": "all",
+    "git.autorefresh": true,
     "git.confirmSync": false,
+    "git.enableCommitSigning": false,
+    "git.enableSmartCommit": true,
+    "git.replaceTagsWhenPull": true,
+
+    // -------- Configuracoes do SCM --------
+    "scm.defaultViewMode": "tree",
+    "scm.showHistoryGraph": false,
+
+    // -------- Configuracoes de busca --------
+    "search.defaultViewMode": "tree",
+
+    // -------- Configuracoes do terminal --------
+    "terminal.integrated.allowedLinkSchemes": [
+        "file",
+        "http",
+        "https",
+        "mailto",
+        "vscode",
+        "vscode-insiders",
+        "docker-desktop"
+    ],
+    "terminal.integrated.fontFamily": "JetBrains Mono, Cascadia Code, Consolas",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontWeight": "normal",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+        "Git Bash": {
+            "source": "Git Bash"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+
+    // -------- Configuracoes de janela --------
+    "window.commandCenter": false,
+    "window.title": "${dirty}${rootName}${separator}${activeEditorShort}",
+    "window.titleBarStyle": "custom",
+    "window.menuBarVisibility": "toggle",
+
+    // -------- Configuracoes do workbench --------
+    "workbench.activityBar.iconClickBehavior": "focus",
+    "workbench.activityBar.location": "top",
+    "workbench.editor.editorActionsLocation": "titleBar",
+    "workbench.editor.labelFormat": "short",
+    "workbench.editor.showTabs": "multiple",
+    "workbench.editor.tabSizing": "shrink",
+    "workbench.layoutControl.type": "menu",
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.list.smoothScrolling": true,
+    "workbench.sideBar.location": "left",
+    "workbench.startupEditor": "readme",
+    "workbench.tree.enableStickyScroll": true,
+    "workbench.tree.indent": 25,
+    "workbench.tree.renderIndentGuides": "always",
+    "workbench.colorTheme": "Monokai",
+
+    // -------- Configuracoes do Zen Mode --------
+    "zenMode.hideLineNumbers": false,
+
+    // -------- Configuracoes de linguagens --------
+    "php.validate.run": "onSave",
+
+    // -------- Configuracoes de extensoes --------
+    "fonted.font": "JetBrains Mono, Cascadia Code, Consolas",
+
+    // -------- GitHub Copilot --------
+    "github.copilot.chat.localeOverride": "pt-br",
+    "github.copilot.chat.welcomeMessage": "always",
+    "github.copilot.editor.enableAutoCompletions": true,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": true,
+        "markdown": true,
+        "scminput": true
+    },
+
+    // -------- GitLens --------
+    "gitlens.views.tags.files.layout": "tree",
+    "gitlens.codeLens.authors.enabled": false,
+    "gitlens.codeLens.recentChange.enabled": false,
     "gitlens.views.scm.grouped.views": {
         "commits": true,
         "branches": false,
@@ -34,23 +191,40 @@
         "searchAndCompare": false,
         "launchpad": false
     },
-    "powermode.combo.location": "off",
-    "powermode.enabled": true,
-    "powermode.presets": "flames",
-    "powermode.shake.enabled": false,
-    "search.defaultViewMode": "tree",
-    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+
+    // -------- PHP parameter hints --------
+    "phpParameterHint.fontSize": 14,
+    "phpParameterHint.hintTypeName": 0,
+    "phpParameterHint.onChange": true,
+    "phpParameterHint.showDollarSign": true,
+
+    // -------- Configuracoes de symbols --------
+    "symbols.files.associations": {},
+    "symbols.folders.associations": {},
+    "symbols.hidesExplorerArrows": false,
+
+    // -------- Configuracoes do Discord presence --------
     "vscord.status.buttons.button1.git.active.label": "Visualizar projeto",
     "vscord.status.details.text.debugging": "No Projeto: {workspace}",
     "vscord.status.details.text.editing": "No Projeto: {workspace}",
     "vscord.status.details.text.idle": "Analisando: {workspace}",
-    "vscord.status.details.text.notInFile": "Não está em arquivo",
+    "vscord.status.details.text.notInFile": "Nao esta em arquivo",
     "vscord.status.state.text.debugging": "Debugando {file_name}{file_extension}",
     "vscord.status.state.text.editing": "Trabalhando em {file_name}{file_extension}",
     "vscord.status.state.text.viewing": "Visualizando {file_name}{file_extension}",
-    "window.commandCenter": false,
-    "window.title": "${dirty}${rootName}${separator}${activeEditorShort}",
-    "workbench.activityBar.location": "top",
-    "workbench.colorTheme": "Monokai",
-    "workbench.iconTheme": "material-icon-theme"
+
+    // -------- Configuracoes do database client --------
+    "database-client.disableSqlCodeLenNew": true,
+    "database-client.autoSync": true,
+    "database-client.bindConnectionByActiveMark": false,
+    "database-client.enableEditorCodeLens": false,
+
+    // -------- Configuracoes do powermode --------
+    "powermode.enabled": true,
+    "powermode.shake.enabled": false,
+    "powermode.presets": "flames",
+    "powermode.combo.location": "off",
+    "powermode.combo.counterEnabled": "hide"
 }
