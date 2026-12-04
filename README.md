@@ -1,5 +1,9 @@
 # Felipe dos Santos Cavalca
 
+<a href="https://github.com/Felipe-Cavalca">
+  <img src="https://github.com/Felipe-Cavalca.png?size=200" alt="Felipe Cavalca" width="120" height="120" style="border-radius: 50%;">
+</a>
+
 ## 🔍 Index / Índice
 
 * [👤 About me (English)](#about-me-english)
@@ -30,13 +34,13 @@ Olá! Meu nome é **Felipe Cavalca**, sou desenvolvedor com formação universit
 ## 👏 Supporters / Apoiadores
 
 <a href="https://github.com/DarlaTorres">
-  <img src="https://avatars.githubusercontent.com/u/66099962?v=4" width="40" height="40" style="border-radius: 50%;">
+  <img src="https://avatars.githubusercontent.com/u/66099962?v=4" alt="DarlaTorres" width="40" height="40" style="border-radius: 50%;">
+</a>
 <a href="https://github.com/profjonhson">
-  <img src="https://avatars.githubusercontent.com/u/42740942?v=4" width="40" height="40" style="border-radius: 50%;">
+  <img src="https://avatars.githubusercontent.com/u/42740942?v=4" alt="profjonhson" width="40" height="40" style="border-radius: 50%;">
 </a>
 <a href="https://github.com/joaocavalca10">
-  <img src="https://avatars.githubusercontent.com/u/85898316?v=4" width="40" height="40" style="border-radius: 50%;">
-</a>
+  <img src="https://avatars.githubusercontent.com/u/85898316?v=4" alt="joaocavalca10" width="40" height="40" style="border-radius: 50%;">
 </a>
 
 ## 🔗 Useful Links / Links Úteis
